@@ -2,7 +2,7 @@ from argon2 import PasswordHasher
 from requests import Session
 
 import models
-from custom_exceptions.conflict_exception import ConflictException
+from custom_exceptions.ConflictException import ConflictException
 from services.abc_user_service import ABCUserService
 
 
