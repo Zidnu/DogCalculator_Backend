@@ -121,8 +121,8 @@ jobs:
         run: coverage run -m unittest discover -s tests/unit -t .
 
       # Ajetaan integraatiotestit; --append lisää kattavuuden yksikkötestien tuloksiin
-      #- name: Run Integration Tests
-       # run: coverage run --append -m unittest discover -s tests/integration -t .
+      - name: Run Integration Tests
+        run: coverage run --append -m unittest discover -s tests/integration -t .
 
       # Tulostetaan molempien testiajojen yhteinen kattavuusraportti jobin lokiin
       - name: Coverage Report
