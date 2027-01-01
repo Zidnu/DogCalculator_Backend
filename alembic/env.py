@@ -15,7 +15,6 @@ from dotenv import load_dotenv
 
 import models  # noqa: F401
 from db import Base
-import models  # noqa: F401
 
 load_dotenv()
 

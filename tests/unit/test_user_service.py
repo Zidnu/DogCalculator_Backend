@@ -3,7 +3,7 @@ import unittest
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
-from custom_exceptions.ConflictException import ConflictException
+from custom_exceptions.conflict_exception import ConflictException
 from db import Base
 from services.user_service import UserService
 

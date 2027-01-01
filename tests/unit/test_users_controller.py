@@ -3,7 +3,7 @@ import unittest
 from fastapi.testclient import TestClient
 
 import models
-from custom_exceptions.ConflictException import ConflictException
+from custom_exceptions.conflict_exception import ConflictException
 from factories.services import user_service_factory
 from main import app
 from tests.fakes import FakeUserService

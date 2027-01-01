@@ -3,7 +3,7 @@ from typing import Annotated
 from fastapi import APIRouter, Depends, HTTPException, status
 
 import dtos.users
-from custom_exceptions.ConflictException import ConflictException
+from custom_exceptions.conflict_exception import ConflictException
 from factories.services import user_service_factory
 from services.abc_user_service import ABCUserService
 
