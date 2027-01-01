@@ -1,27 +1,8 @@
 
-import os
+from fastapi import FastAPI
 
-from dotenv import load_dotenv
-from sqlalchemy import create_engine
-from sqlalchemy.orm import declarative_base, sessionmaker
+from controllers import users_controller
 
-load_dotenv()
+app = FastAPI()
 
-# postgresql+psycopg2://postgres:salasana@localhost:5434/DogCalculator
-DATABASE_URL = os.getenv('DATABASE_URL', "")
-
-# engine luodaan kerran koko sovelluksen eliniäksi
-engine = create_engine(DATABASE_URL)
-
-SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
-
-# Kaikki model-luokat perivät tämän
-Base = declarative_base()
-
-
-def get_db():
-    db = SessionLocal()
-    try:
-        yield db
-    finally:
-        db.close()
+app.include_router(users_controller.router)

@@ -15,3 +15,5 @@ passlib
 argon2-cffi
 #
 pyjwt[crypto]
+
+pydantic==2.14.4
